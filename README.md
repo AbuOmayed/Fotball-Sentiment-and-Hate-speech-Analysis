@@ -1,9 +1,9 @@
 # BFFSH-Dataset: Sentiment Analysis and Hate Speech Detection of Bangladeshi Football Fans’ Comments
 
-[![Paper](https://img.shields.io/badge/Paper-IEEE-blue.svg)](#) <!-- Add link to paper when published -->
-[![Dataset](https://img.shields.io/badge/Dataset-BFFSH-orange.svg)](#) 
+## 📊 Dataset
 
-#### Note: This dataset will be made publicly available upon the paper's publication (currently under peer review).
+[![Dataset on Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-omayed%2FBFFSH__dataset-yellow)](https://huggingface.co/datasets/omayed/BFFSH_dataset)
+
 
 This repository contains the official dataset, preprocessing scripts, and deep learning models for the paper: **"BFFSH-dataset: A Dataset for Sentiment Analysis and Hate Speech Detection of Bangladeshi Football Fans’ Comments on the FIFA World Cup 2026."**
 
